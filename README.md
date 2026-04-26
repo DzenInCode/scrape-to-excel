@@ -1,5 +1,7 @@
 # scrape-to-excel
 
+![scrape-to-excel](assets/cover.png)
+
 Scrape any website to a formatted Excel workbook.
 
 Ships with a working demo against [books.toscrape.com](https://books.toscrape.com) — swap two parser functions to point it at your target site.
